@@ -58,7 +58,7 @@ I enjoy testing beyond the UI — validating APIs, data, integrations, and the p
 
 ### 💻 Development, CI/CD & Cloud
 
-**Visual Studio Code** • **IntelliJ IDEA** • **PyCharm**
+**Visual Studio Code** • **IntelliJ IDEA** • 🧠 **AI-assisted Software Testing**
 
 **Jenkins** • **BrowserStack** • **GitHub Copilot**
 
@@ -128,7 +128,6 @@ My goal is to build **maintainable, meaningful automation** — not simply creat
 
 🤖 **AI & LLM Testing**
 
-🧠 **AI-assisted Software Testing**
 
 🔬 New approaches to **intelligent test automation**
 
